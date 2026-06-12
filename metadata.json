@@ -1,0 +1,6 @@
+{
+  "name": "Playwright Enterprise Framework",
+  "description": "An interactive workspace, code explorer, and learning dashboard showcasing a production-grade, enterprise-ready Playwright testing framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

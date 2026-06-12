@@ -1,0 +1,17 @@
+[
+  {
+    "username": "qa_admin_user",
+    "password": "SecretPassword123!",
+    "role": "admin"
+  },
+  {
+    "username": "qa_standard_user",
+    "password": "UserPassword456!",
+    "role": "standard"
+  },
+  {
+    "username": "qa_guest_user",
+    "password": "GuestPassword789!",
+    "role": "guest"
+  }
+]

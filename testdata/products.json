@@ -1,0 +1,20 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Enterprise Security Gateway",
+    "price": 299.99,
+    "category": "Networking"
+  },
+  {
+    "id": "prod-002",
+    "name": "Cloud Observability Agent",
+    "price": 49.00,
+    "category": "DevOps"
+  },
+  {
+    "id": "prod-003",
+    "name": "Kubernetes Backup Vault",
+    "price": 125.50,
+    "category": "Storage"
+  }
+]
